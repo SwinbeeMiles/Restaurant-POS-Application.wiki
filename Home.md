@@ -5,4 +5,4 @@ This application is created for the case study which is under the Development Pr
 * Muhammad Zikri bin Dawek
 * Tan Woon Jie
 * Toh Jie Jin
-* Jessie
+* Jessie Su Yih Ying
